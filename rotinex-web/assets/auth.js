@@ -19,18 +19,18 @@
 
   const T = english
     ? {
-        sign_in: "Sign in to Rotinex", message: "Check your e-mail", sign_up: "Create your account", forgot: "Forgot password",
+        sign_in: "Sign in to Rumoleve", message: "Check your e-mail", sign_up: "Create your account", forgot: "Forgot password",
         name: "What should we call you?", e_name: "Tell us how you'd like to be called.",
         email: "E-mail", password: "Password", password_new: "Password (at least 8 characters)",
         confirm: "Repeat the password", go_sign_in: "Sign in", go_sign_up: "Create account",
         send_link: "Send link", go_forgot: "Forgot password?", google: "Continue with Google", or: "or",
         terms: "I have read and accept the Terms of Use and the Privacy Policy",
-        health: "I allow Rotinex to keep my health data (sleep, medicines, appointments, tests) so I can follow it in the app. I can withdraw this anytime.",
+        health: "I allow Rumoleve to keep my health data (sleep, medicines, appointments, tests) so I can follow it in the app. I can withdraw this anytime.",
         draft: "The full Terms and Privacy Policy are under legal review and will be available before launch.",
         trial: "12 free days of the Complete plan, no card.",
         google_terms: "By continuing with Google you accept the Terms of Use and the Privacy Policy.",
         forgot_hint: "Enter your account's e-mail. If it's registered, you'll get a link to set a new password.",
-        check_email: "We sent a confirmation link to your e-mail. Open it to start using Rotinex (check spam too).",
+        check_email: "We sent a confirmation link to your e-mail. Open it to start using Rumoleve (check spam too).",
         recover_sent: "If that e-mail has an account, we sent a link to set a new password.",
         opened: "Already signed in on this device? Open the app",
         close: "Close", wait: "One moment…",
@@ -46,18 +46,18 @@
         e_generic: "That didn't work. Try again in a moment.",
       }
     : {
-        sign_in: "Entrar no Rotinex", message: "Confira seu e-mail", sign_up: "Criar sua conta", forgot: "Esqueci a senha",
+        sign_in: "Entrar no Rumoleve", message: "Confira seu e-mail", sign_up: "Criar sua conta", forgot: "Esqueci a senha",
         name: "Como prefere ser chamada(o)?", e_name: "Conte como prefere ser chamada(o).",
         email: "E-mail", password: "Senha", password_new: "Senha (mínimo 8 caracteres)",
         confirm: "Repita a senha", go_sign_in: "Entrar", go_sign_up: "Criar conta",
         send_link: "Enviar link", go_forgot: "Esqueci a senha", google: "Continuar com o Google", or: "ou",
         terms: "Li e aceito os Termos de Uso e a Política de Privacidade",
-        health: "Autorizo o Rotinex a guardar meus dados de saúde (sono, remédios, consultas, exames) para eu acompanhar no app. Posso retirar quando quiser.",
+        health: "Autorizo o Rumoleve a guardar meus dados de saúde (sono, remédios, consultas, exames) para eu acompanhar no app. Posso retirar quando quiser.",
         draft: "Os textos completos dos Termos e da Política estão em revisão jurídica e ficarão disponíveis antes do lançamento.",
         trial: "12 dias grátis do plano Completo, sem cartão.",
         google_terms: "Ao continuar com o Google, você aceita os Termos de Uso e a Política de Privacidade.",
         forgot_hint: "Informe o e-mail da sua conta. Se ele estiver cadastrado, você recebe um link para criar uma nova senha.",
-        check_email: "Enviamos um link de confirmação para o seu e-mail. Abra o link para começar a usar o Rotinex (veja também o spam).",
+        check_email: "Enviamos um link de confirmação para o seu e-mail. Abra o link para começar a usar o Rumoleve (veja também o spam).",
         recover_sent: "Se esse e-mail tiver conta, enviamos um link para criar uma nova senha.",
         opened: "Já entrou neste aparelho? Abrir o app",
         close: "Fechar", wait: "Só um instante…",
@@ -203,7 +203,7 @@
     robotToken = null;
     dialog.innerHTML = `<form class="auth-card" novalidate>
       <button type="button" class="auth-close" data-action="close" aria-label="${T.close}">×</button>
-      <img class="auth-logo" src="${new URL("assets/rotinex-logo.png", root).href}" alt="Rotinex">
+      <img class="auth-logo" src="${new URL("assets/rumoleve-logo.png", root).href}" alt="Rumoleve">
       <h2 id="auth-title">${T[mode] || T.sign_in}</h2>
       ${message ? `<p class="auth-message" role="status">${message}</p>` : ""}
       ${body()}
